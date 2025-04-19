@@ -68,10 +68,5 @@ This is a Fabric mod, requiring Fabric API.
 
 #### ❓ _The Future_
 I will try my best to keep the mod up to date.  
-New features are possible but unlikely to happen.  
-
-#### 🚧 _Known Issues_
-Currently **you must reload your world for the pocket dimension to generate.** I am working to resolve this issue.
-Attempting to leave when a player is carrying multiple suitcases with the same name can cause dimension teleport errors.  
-Falling out of the world in the pocket dimension does not propery return you when first loaded.
+New features are possible but unlikely to happen.
 
